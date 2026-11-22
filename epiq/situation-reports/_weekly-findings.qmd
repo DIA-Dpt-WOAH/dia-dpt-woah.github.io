@@ -2,16 +2,13 @@
 ::: {.band .pink .weekly-findings}
 ### 📌 Epidemic intelligence: key findings of the week
 
-[Week of 12 October 2026]{.weekly-date}
+[Week of 16 November 2026]{.weekly-date}
 
-- **🐦 HPAI, new event in Chinese Taipei**: H5N1 in poultry in Taipei (event started 8 August 2026). Only 3 poultry outbreaks were reported worldwide in August, in line with the seasonal low in the Northern hemisphere.
-- **🐦 HPAI in mammals, USA**: H5N1 outbreaks in a cat and in a mustelid were reported in August 2026, after outbreaks in cattle in July.
-- **🐦 HPAI, first detection in a wild bird in New Zealand**: H5N1 in a subantarctic skua in Wellington (8 July 2026).
-- **🐦 HPAI in wild birds, record season**: 7,444 outbreaks in wild birds since October 2025 (to 31 August), against 1,926 in the whole previous season, mostly in Europe.
-- **🐖 African swine fever, new areas in Europe**: Finland reported its first occurrence of ASF in wild boar (24 July 2026), and Hungary its first occurrence in a zone, in domestic pigs in Somogy (6 August 2026).
+- **🐦 HPAI this week (13–19 November)**: the most poultry outbreaks were reported by Germany, the Netherlands and Norway (8 each). In non-poultry species, the most outbreaks were reported by Peru (123), Germany (58) and the United Kingdom (34).
+- **🐦 HPAI in September, new events in poultry**: Suriname (Paramaribo), Cambodia (H5N1, Otdar Mean Chey) and the United Kingdom (H5N5, Scotland). Worldwide, 20 outbreaks were reported in poultry and 30 in non-poultry birds and mammals, with about 467,458 poultry dead or culled.
+- **🐦 HPAI in wild birds and mammals**: 7,831 outbreaks in wild birds across 61 countries and territories in the season from October 2025 to September 2026, far more than in the two previous seasons. One new outbreak in a mammal, an Arctic fox in Norway. Unusual mortality was seen in snow petrels in the sub-Antarctic islands and Antarctica, with no HPAI cases confirmed or suspected there.
+- **🐖 African swine fever, first occurrence in South Sudan**: the event started in July 2026 and was reported in September. ASF recurred in Poland (Podlaskie and Lubelskie) and Ukraine (Kherson). In September, Europe reported 61 outbreaks in domestic pigs and 170 in wild boar, with 12,958 pig losses.
+- **🐄 Lumpy skin disease**: 1,372 outbreaks are currently recorded worldwide in events started since June 2024. Forty countries reported 10,217 outbreaks since July 2024 (+6 this week). Warmer and wetter seasonal forecasts in France, Korea (Rep. of) and Italy may favour vector activity and are worth monitoring.
 
-- **🦌 Wildlife, classical swine fever in Asia and the Pacific**: CSF emerged as the third most-reported wildlife disease in Q1 2026, with 451 outbreaks, all in wild boar in Asia and the Pacific. It did not feature in the previous quarter.
-- **🦌 Wildlife, rabies in new countries**: first occurrence of rabies in wildlife in Chad, Congo (Rep. of the), Israel, Moldova and Romania (January–March 2026).
-
-Sources: [HPAI situation reports 85–86](avian-influenza/index.qmd) · [ASF situation reports 79–80](african-swine-fever/index.qmd) · [Wildlife situation report Q1/26](wildlife/index.qmd)
+Sources: [HPAI monthly report 87 and weekly report 18](avian-influenza/index.qmd) · [ASF situation report 81](african-swine-fever/index.qmd) · [LSD report 13](lumpy-skin-disease/index.qmd)
 :::
