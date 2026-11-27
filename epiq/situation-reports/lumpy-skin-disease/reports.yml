@@ -5,6 +5,9 @@
 # - title: "Situation report no. 1"
 #   date: 2026-10-01
 #   pdf: documents/report-2026-10-01.pdf
+- title: "LSD global epidemic intelligence report 14 (20–26 November 2026)"
+  date: 2026-11-26
+  html: documents/lsd-report-14.html
 - title: "LSD global epidemic intelligence report 13 (13–19 November 2026)"
   date: 2026-11-19
   html: documents/lsd-report-13.html
