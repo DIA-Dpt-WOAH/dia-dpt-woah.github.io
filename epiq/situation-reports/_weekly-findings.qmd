@@ -2,13 +2,13 @@
 ::: {.band .pink .weekly-findings}
 ### 📌 Epidemic intelligence: key findings of the week
 
-[Week of 16 November 2026]{.weekly-date}
+[Week of 23 November 2026]{.weekly-date}
 
-- **🐦 HPAI this week (13–19 November)**: the most poultry outbreaks were reported by Germany, the Netherlands and Norway (8 each). In non-poultry species, the most outbreaks were reported by Peru (123), Germany (58) and the United Kingdom (34).
-- **🐦 HPAI in September, new events in poultry**: Suriname (Paramaribo), Cambodia (H5N1, Otdar Mean Chey) and the United Kingdom (H5N5, Scotland). Worldwide, 20 outbreaks were reported in poultry and 30 in non-poultry birds and mammals, with about 467,458 poultry dead or culled.
-- **🐦 HPAI in wild birds and mammals**: 7,831 outbreaks in wild birds across 61 countries and territories in the season from October 2025 to September 2026, far more than in the two previous seasons. One new outbreak in a mammal, an Arctic fox in Norway. Unusual mortality was seen in snow petrels in the sub-Antarctic islands and Antarctica, with no HPAI cases confirmed or suspected there.
-- **🐖 African swine fever, first occurrence in South Sudan**: the event started in July 2026 and was reported in September. ASF recurred in Poland (Podlaskie and Lubelskie) and Ukraine (Kherson). In September, Europe reported 61 outbreaks in domestic pigs and 170 in wild boar, with 12,958 pig losses.
-- **🐄 Lumpy skin disease**: 1,372 outbreaks are currently recorded worldwide in events started since June 2024. Forty countries reported 10,217 outbreaks since July 2024 (+6 this week). Warmer and wetter seasonal forecasts in France, Korea (Rep. of) and Italy may favour vector activity and are worth monitoring.
+- **🐦 HPAI this week (20–26 November)**: the most poultry outbreaks were reported by the Netherlands (10), Korea (Rep. of) (10) and the United Kingdom (9). In non-poultry species, the most outbreaks were reported by Peru (123), Chile (67) and Germany (58).
+- **🐦 HPAI, the 2026–2027 season has started**: in October, 11 countries and territories in the Americas, Europe and Asia and the Pacific reported 41 new outbreaks in poultry. New poultry events include Mexico (Yucatán), Peru (Piura), India (Tamil Nadu), Denmark, Germany (Schleswig-Holstein), the Netherlands (Noord-Holland) and the United Kingdom (England).
+- **🐦 HPAI in wild birds and mammals**: 217 new outbreaks in non-poultry birds and mammals were reported by 28 countries and territories in October, mostly in Europe. Mammal detections included bovines in the United States and an otter in the United Kingdom. The previous season (October 2025 – September 2026) closed with 7,860 outbreaks in wild birds in 61 countries and territories, against 1,927 the season before.
+- **🐖 African swine fever**: no new events in October. Hungary reported ASF in a new zone (event started in September). Europe reported 24 outbreaks in domestic pigs and 345 in wild boar, with 7,044 pig losses. In Bulgaria, ASF "jumped" about 23 km from the nearest reported outbreaks.
+- **🐄 Lumpy skin disease**: 1,376 outbreaks are currently recorded worldwide in events started since June 2024. Quantitative reports reached 10,291 outbreaks since July 2024 (+74 this week, of which +70 in Pakistan). Warmer and wetter seasonal forecasts in France, Korea (Rep. of) and Italy remain worth monitoring.
 
-Sources: [HPAI monthly report 87 and weekly report 18](avian-influenza/index.qmd) · [ASF situation report 81](african-swine-fever/index.qmd) · [LSD report 13](lumpy-skin-disease/index.qmd)
+Sources: [HPAI monthly report 88 and weekly report 19](avian-influenza/index.qmd) · [ASF situation report 82](african-swine-fever/index.qmd) · [LSD report 14](lumpy-skin-disease/index.qmd)
 :::

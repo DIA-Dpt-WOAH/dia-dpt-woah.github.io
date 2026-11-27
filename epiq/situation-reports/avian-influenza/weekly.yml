@@ -5,6 +5,9 @@
 # - title: "Situation report no. 1"
 #   date: 2026-10-01
 #   pdf: documents/report-2026-10-01.pdf
+- title: "HPAI weekly global situation report 19 (20–26 November 2026)"
+  date: 2026-11-26
+  html: documents/hpai-weekly-report-19.html
 - title: "HPAI weekly global situation report 18 (13–19 November 2026)"
   date: 2026-11-19
   html: documents/hpai-weekly-report-18.html
